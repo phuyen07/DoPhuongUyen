@@ -745,9 +745,9 @@ body {
 .hero-scrapbook {
   position: relative;
   display: grid;
-  grid-template-columns: 1.02fr 1.15fr;
-  gap: 26px;
-  align-items: start;
+  grid-template-columns: 0.96fr 1.18fr;
+  gap: 28px;
+  align-items: center;
   padding: 14px 4px 18px;
 }
 .hero-banner-top {
@@ -2729,6 +2729,7 @@ body {
   </style>
 </head>
 <body>
+  <audio id="bg-audio" src="CORTIS%20%28%EC%BD%94%EB%A5%B4%ED%8B%B0%EC%8A%A4%29%20%27What%20You%20Want%27%20Official%20MV%20-%20HYBE%20LABELS.mp3" preload="auto" autoplay loop playsinline></audio>
   <canvas id="sparkle-canvas" aria-hidden="true"></canvas>
   <div id="scroll-progress" aria-hidden="true"></div>
 
@@ -2829,7 +2830,7 @@ body {
                 </div>
               </div>
 
-              <!-- Left Column: Polaroid Avatar + Keonho Mini Card + Cookie Dog -->
+              <!-- Left Column: Polaroid Avatar -->
               <div class="hero-left">
                 <div class="polaroid-frame reveal">
                   <div class="washi yellow" style="top:-10px; left:34%; transform:rotate(-6deg);"></div>
@@ -2846,27 +2847,9 @@ body {
                     <span>✦ SIS · VNU</span>
                   </div>
                 </div>
-
-                <div class="polaroid-keonho-strip reveal" style="overflow:visible;margin-top:16px;">
-                  <img src="assets/cutout_keonho_1.png" class="idol-sticker idol-peek-pop" alt="Keonho sticker" data-zoom="assets/cutout_keonho_1.png" data-caption="Keonho (An Keon-ho) — CORTIS · BIGHIT MUSIC" />
-                  <div style="flex:1;">
-                    <span class="tag-sticker sky" style="font-size:10px;padding:2px 8px;margin-bottom:4px;">Góc nạp năng lượng</span>
-                    <h4>CORTIS · KEONHO</h4>
-                    <p>Bias cậu út sinh ngày 14/02/2009 với năng lượng tươi sáng và tinh thần <em>“Color Outside the Lines”</em> — cảm hứng để mình tự do thử nghiệm sáng tạo trong học tập.</p>
-                  </div>
-                  <span class="number-disc" style="width:30px;height:30px;font-size:13px;">2</span>
-                </div>
-
-                <div class="cookie-strip reveal">
-                  <img src="assets/sticker_cookie_dog.png" class="custom-sticker sticker-bob" alt="Chú cún Cookie" />
-                  <div>
-                    <div class="cookie-text">My tiny inspiration: Cookie vibe 🐶</div>
-                    <div class="cookie-sub">Mỗi lần bí ý tưởng viết báo cáo hay dàn trang, cứ mở nhạc CORTIS lên, ngắm chút màu pastel là lại có hứng làm tiếp ngay.</div>
-                  </div>
-                </div>
               </div>
 
-              <!-- Right Column: Lined Bio Sheet + ID Badge + Mini Player -->
+              <!-- Right Column: Lined Bio Sheet -->
               <div class="hero-right">
                 <div class="lined-card bio-sheet reveal" style="overflow:visible;">
                   <svg class="clip-bulldog" viewBox="0 0 80 60" fill="none" aria-hidden="true">
@@ -2900,44 +2883,6 @@ body {
                     <span class="tag-sticker butter pill">Scrapbook Zine</span>
                     <span class="tag-sticker lime pill">AI Companion</span>
                     <span class="tag-sticker cream pill">COER · Keonho 0214</span>
-                  </div>
-                </div>
-
-                <!-- ID Badge + Music Mini Player -->
-                <div class="id-row reveal" style="position:relative;">
-                  <img src="assets/cutout_keonho_4.png" class="idol-sticker idol-float-side" alt="Keonho sticker góc nghiêng" data-zoom="assets/cutout_keonho_4.png" data-caption="Keonho (CORTIS) · 0214 ✦" />
-                  <div class="id-badge-wrap">
-                    <div class="id-lanyard-clip" aria-hidden="true"></div>
-                    <div class="id-badge">
-                      <div class="id-badge-body">
-                        <div class="id-badge-photo">
-                          <img src="avt.jpg" alt="Thẻ sinh viên mini Đỗ Phương Uyên" />
-                        </div>
-                        <div class="id-badge-info">
-                          <h4>Phương Uyên</h4>
-                          <p>Quản trị thương hiệu<br/>SIS · VNU · 25090708</p>
-                          <div class="id-sign">PhuongUyen ✦</div>
-                        </div>
-                      </div>
-                      <div class="id-badge-footer">DIGITAL PORTFOLIO · 2026</div>
-                    </div>
-                  </div>
-
-                  <div class="cortis-player">
-                    <audio id="bg-audio" src="CORTIS%20%28%EC%BD%94%EB%A5%B4%ED%8B%B0%EC%8A%A4%29%20%27What%20You%20Want%27%20Official%20MV%20-%20HYBE%20LABELS.mp3" preload="auto" autoplay loop playsinline></audio>
-                    <div class="player-top">
-                      <div class="vinyl-disc" id="vinyl-disc"></div>
-                      <div class="player-meta">
-                        <h4>What You Want</h4>
-                        <span id="player-status">CORTIS · Đang chuẩn bị phát ♪</span>
-                      </div>
-                    </div>
-                    <div class="player-controls">
-                      <button type="button" class="play-btn" id="mini-play-btn" aria-label="Phát hoặc tạm dừng nhạc nền">▶</button>
-                      <div class="track-bar" id="track-bar" style="cursor:pointer;" title="Bấm để tua nhạc"><div class="track-fill" id="track-fill" style="width:0%;"></div></div>
-                      <span id="track-time" style="font-size:10.5px;font-weight:700;color:var(--ink-muted);min-width:34px;text-align:right;">0:00</span>
-                      <div class="track-eq" id="track-eq"><i></i><i></i><i></i></div>
-                    </div>
                   </div>
                 </div>
               </div>
