@@ -746,9 +746,9 @@ body {
   position: relative;
   display: grid;
   grid-template-columns: 0.96fr 1.18fr;
-  gap: 28px;
-  align-items: center;
-  padding: 14px 4px 18px;
+  gap: 26px;
+  align-items: stretch;
+  padding: 14px 4px 12px;
 }
 .hero-banner-top {
   grid-column: 1 / -1;
@@ -840,7 +840,7 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 22%;
+  object-position: center 82%;
   display: block;
 }
 .polaroid-code {
@@ -863,8 +863,9 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font-family: var(--font-hand);
-  font-size: 18px;
+  font-family: var(--font-body);
+  font-size: 13.5px;
+  font-weight: 600;
   color: var(--ink-soft);
 }
 .polaroid-keonho-strip {
@@ -929,8 +930,10 @@ body {
   --rot: -2deg;
 }
 .cookie-strip .cookie-text {
-  font-family: var(--font-hand);
-  font-size: 19px;
+  font-family: var(--font-display);
+  font-size: 17px;
+  line-height: 1.2;
+  font-weight: 800;
   color: var(--ink);
 }
 .cookie-strip .cookie-sub {
@@ -965,7 +968,6 @@ body {
   gap: 8px;
   font-size: 14px;
   line-height: 32px;
-  padding-right: 92px;
 }
 .bio-row {
   display: flex;
@@ -1275,9 +1277,21 @@ body {
   transform: rotate(-4deg);
 }
 .goals-portfolio-card {
-  padding-right: 142px;
-  padding-bottom: 28px;
+  padding-right: 24px;
+  padding-bottom: 24px;
   overflow: visible;
+}
+.hero-fun-row {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 18px;
+  align-items: stretch;
+}
+@media (max-width: 900px) {
+  .hero-fun-row {
+    grid-template-columns: 1fr;
+  }
 }
 .page-hero-text {
   display: flex;
@@ -2861,7 +2875,6 @@ body {
   <rect x="12" y="22" width="56" height="28" rx="6" fill="url(#clipMetal)" stroke="#FFFFFF" stroke-width="2"/>
   <rect x="18" y="39" width="44" height="7" rx="3.5" fill="#4A5462" opacity="0.28"/>
 </svg>
-                  <img src="assets/cutout_keonho_6.png" class="idol-sticker idol-float-bio" alt="Keonho sticker đứng" data-zoom="assets/cutout_keonho_6.png" data-caption="Keonho (CORTIS) · Sticker cắt nền" />
                   <div class="washi mint" style="top:-8px; right:26px; transform:rotate(8deg);"></div>
                   <h3>
                     <span>Hồ sơ ngắn gọn của mình</span>
@@ -2888,8 +2901,29 @@ body {
               </div>
             </div>
 
-            <!-- Goals Grid + Large Decorative Keonho Cutout Sticker -->
-            <div class="goals-grid reveal" style="position:relative;padding-bottom:18px;">
+            <!-- Balanced 2-Column Inspiration Row (Góc nạp năng lượng + Cookie vibe) -->
+            <div class="hero-fun-row reveal">
+              <div class="polaroid-keonho-strip" style="overflow:visible;">
+                <img src="assets/keonho_energy.png" class="idol-sticker idol-peek-pop" alt="Keonho - CORTIS" data-zoom="assets/keonho_energy.png" data-caption="Keonho (An Keon-ho) — CORTIS · BIGHIT MUSIC" />
+                <div style="flex:1;">
+                  <span class="tag-sticker sky" style="font-size:10px;padding:2px 8px;margin-bottom:4px;">Góc nạp năng lượng</span>
+                  <h4>CORTIS · KEONHO</h4>
+                  <p>Bias cậu út sinh ngày 14/02/2009 với năng lượng tươi sáng và tinh thần <em>“Color Outside the Lines”</em> — cảm hứng để mình tự do thử nghiệm sáng tạo trong học tập.</p>
+                </div>
+                <span class="number-disc" style="width:30px;height:30px;font-size:13px;">2</span>
+              </div>
+
+              <div class="cookie-strip">
+                <img src="assets/sticker_cookie_dog.png" class="custom-sticker sticker-bob" alt="Chú cún Cookie" />
+                <div>
+                  <div class="cookie-text">My tiny inspiration: Cookie vibe 🐶</div>
+                  <div class="cookie-sub">Mỗi lần bí ý tưởng viết báo cáo hay dàn trang, cứ mở nhạc CORTIS lên, ngắm chút màu pastel là lại có hứng làm tiếp ngay.</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Goals Grid -->
+            <div class="goals-grid reveal" style="position:relative;">
               <div class="scrap-card blue-tint">
                 <div class="washi yellow" style="top:-10px; right:26px; transform:rotate(4deg);"></div>
                 <h3 class="section-heading"><span class="h-dot sky">✦</span> Mục tiêu học tập &amp; định hướng cá nhân</h3>
@@ -2910,7 +2944,6 @@ body {
                   <li><span class="g-ico sky">03</span><span><strong>Thể hiện dấu ấn cá nhân rõ nét:</strong> Biến một tập hồ sơ môn học thành cuốn scrapbook sống động mang phong cách CORTIS &amp; Keonho — thân thiện, dễ đọc trên cả máy tính lẫn điện thoại.</span></li>
                   <li><span class="g-ico lime">04</span><span><strong>Thuận tiện chia sẻ &amp; phát triển tiếp:</strong> Dễ gửi đường dẫn cho giảng viên, bạn bè hoặc nhà tuyển dụng xem ngay mà không cần tải hàng loạt tệp nặng về máy.</span></li>
                 </ul>
-                <img src="assets/cutout_keonho_2.png" class="idol-sticker idol-corner-large" alt="Keonho sticker lớn" data-zoom="assets/cutout_keonho_2.png" data-caption="Keonho · Color Outside the Lines ✦" />
               </div>
             </div>
           </section>
